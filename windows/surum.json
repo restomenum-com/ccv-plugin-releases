@@ -1,11 +1,11 @@
 {
   "bicim": 1,
   "platform": "windows",
-  "surumKodu": 55,
-  "surum": "1.55.0",
-  "commit": "e3fb72d6ffe90e3353ed4b7919241f341d4ad275",
-  "dosya": "https://github.com/restomenum-com/ccv-plugin-releases/releases/download/windows-55/RestomenumCCVAgent-Setup-1.55.0.exe",
-  "boyut": 27470670,
-  "sha256": "e7ecccb872dca010d4c68ad4df923d272aa752bda2431eb0e296dccd854ff7df",
-  "yayinlandi": "2026-11-28T11:04:57Z"
+  "surumKodu": 56,
+  "surum": "1.56.0",
+  "commit": "adfc91882532134e95225509a8290ba5607cc1c2",
+  "dosya": "https://github.com/restomenum-com/ccv-plugin-releases/releases/download/windows-56/RestomenumCCVAgent-Setup-1.56.0.exe",
+  "boyut": 27478028,
+  "sha256": "2f07d806832fcbf23b5a56f55a1fb03abb6fd457a0a30e1bc05e1950b0605a7b",
+  "yayinlandi": "2026-11-28T13:45:28Z"
 }
