@@ -1,11 +1,11 @@
 {
   "bicim": 1,
   "platform": "android",
-  "surumKodu": 60,
-  "surum": "1.60.0",
-  "commit": "c220e8425edb54cea78e5fd01b3056dc32d68d87",
-  "dosya": "https://github.com/restomenum-com/ccv-plugin-releases/releases/download/android-60/RestomenumCCV-1.60.0.apk",
+  "surumKodu": 61,
+  "surum": "1.61.0",
+  "commit": "4a55f399b9092999a93886bfcb54b00a2914dabd",
+  "dosya": "https://github.com/restomenum-com/ccv-plugin-releases/releases/download/android-61/RestomenumCCV-1.61.0.apk",
   "boyut": 23355491,
-  "sha256": "a62d62b87d95f4bd8fe926ef16da43f02e309070bf18495c65a2b82e9961b90d",
-  "yayinlandi": "2026-12-06T17:05:31Z"
+  "sha256": "422becebe16eb437ae06dd0ddb6db39d4db290894fa8a2c8fc91d73f7ea81ade",
+  "yayinlandi": "2026-12-06T17:48:52Z"
 }
